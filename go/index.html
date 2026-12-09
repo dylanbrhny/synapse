@@ -217,7 +217,7 @@ body.locked{overflow:hidden}
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.9 8 10 4.6-1.1 8-5 8-10v-6l-8-3Z" stroke="#34d399" stroke-width="1.6" stroke-linejoin="round"/><path d="m8.5 12 2.4 2.4 4.6-4.8" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span><strong>Pay per meeting. 100% refund.</strong> No retainer. You only pay for qualified meetings held, and if none is held within 45 days of going live, every dollar comes back to you.</span>
       </div>
-      <a href="https://cal.com/synapsemfg/30min" target="_blank" rel="noopener" class="btn" data-cta="hero">Check availability<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+      <a href="https://cal.com/synapsemfg/intro-call?booked_by=Website" target="_blank" rel="noopener" class="btn" data-cta="hero">Check availability<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
       <p class="urgency"><span class="pulse" aria-hidden="true"></span>Limited onboarding spots each month.</p>
     </div>
 
@@ -277,7 +277,7 @@ body.locked{overflow:hidden}
   <div class="final">
     <h2>Ready for buyers on your calendar?</h2>
     <p class="sub">Pay per meeting. 100% refund if no meeting is held in your first 45 days. Your price, from your numbers, on the call.</p>
-    <a href="https://cal.com/synapsemfg/30min" target="_blank" rel="noopener" class="btn" data-cta="final">Check availability<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+    <a href="https://cal.com/synapsemfg/intro-call?booked_by=Website" target="_blank" rel="noopener" class="btn" data-cta="final">Check availability<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
     <p class="urgency"><span class="pulse" aria-hidden="true"></span>Limited onboarding spots each month.</p>
   </div>
 
@@ -308,7 +308,7 @@ body.locked{overflow:hidden}
   </div>
 </div>
 
-<div class="mbar" id="mbar"><a href="https://cal.com/synapsemfg/30min" target="_blank" rel="noopener" class="btn" data-cta="sticky">Check availability<span class="sr-only"> (opens in a new tab)</span></a></div>
+<div class="mbar" id="mbar"><a href="https://cal.com/synapsemfg/intro-call?booked_by=Website" target="_blank" rel="noopener" class="btn" data-cta="sticky">Check availability<span class="sr-only"> (opens in a new tab)</span></a></div>
 
 <script>
 (function(){
@@ -487,7 +487,7 @@ body.locked{overflow:hidden}
     (function(C,A,L){var p=function(a,ar){a.q.push(ar);};var d=C.document;C.Cal=C.Cal||function(){var cal=C.Cal,ar=arguments;if(!cal.loaded){cal.ns={};cal.q=cal.q||[];d.head.appendChild(d.createElement('script')).src=A;cal.loaded=true;}if(ar[0]===L){var api=function(){p(api,arguments);};var ns=ar[1];api.q=api.q||[];if(typeof ns==='string'){cal.ns[ns]=cal.ns[ns]||api;p(cal.ns[ns],ar);p(cal,['initNamespace',ns]);}else p(cal,ar);return;}p(cal,ar);};})(window,'https://app.cal.com/embed/embed.js','init');
     document.getElementById('cal-inline').innerHTML='';
     Cal('init','go30',{origin:'https://app.cal.com'});
-    Cal.ns.go30('inline',{elementOrSelector:'#cal-inline',calLink:'synapsemfg/30min',config:Object.assign({layout:'month_view',theme:'dark','ui.color-scheme':'dark',notes:notes()},dms.length?{guests:dms.map(function(d){return d.email;})}:{})});
+    Cal.ns.go30('inline',{elementOrSelector:'#cal-inline',calLink:'synapsemfg/intro-call',config:Object.assign({layout:'month_view',theme:'dark','ui.color-scheme':'dark',notes:notes(),booked_by:'Website'},dms.length?{guests:dms.map(function(d){return d.email;})}:{})});
     Cal.ns.go30('ui',{cssVarsPerTheme:{dark:{'cal-brand':'#4a9eff'}},hideEventTypeDetails:false,colorScheme:'dark',layout:'month_view'});
     Cal.ns.go30('on',{action:'bookingSuccessful',callback:function(){track('booking_made');}});
   }

@@ -3,7 +3,7 @@
 // add the other decision maker's email, and that person is added to the invite as a guest.
 // The links keep their cal.com href, so the calendar still works without JavaScript.
 (function () {
-  var CAL_LINK = 'synapsemfg/30min';
+  var CAL_LINK = 'synapsemfg/intro-call';
   var LINK_SEL = 'a[href*="cal.com/' + CAL_LINK + '"]';
   var PAGE = location.pathname;
 
@@ -240,7 +240,7 @@
     (function (C, A, L) { var p = function (a, ar) { a.q.push(ar); }; var d = C.document; C.Cal = C.Cal || function () { var cal = C.Cal, ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement('script')).src = A; cal.loaded = true; } if (ar[0] === L) { var api = function () { p(api, arguments); }; var ns = ar[1]; api.q = api.q || []; if (typeof ns === 'string') { cal.ns[ns] = cal.ns[ns] || api; p(cal.ns[ns], ar); p(cal, ['initNamespace', ns]); } else p(cal, ar); return; } p(cal, ar); }; })(window, 'https://app.cal.com/embed/embed.js', 'init');
     document.getElementById('sq-cal').innerHTML = '';
     Cal('init', 'site30', { origin: 'https://app.cal.com' });
-    var config = { layout: 'month_view', theme: 'dark', 'ui.color-scheme': 'dark', notes: notes() };
+    var config = { layout: 'month_view', theme: 'dark', 'ui.color-scheme': 'dark', notes: notes(), booked_by: 'Website' };
     if (dms.length) config.guests = dms.map(function (d) { return d.email; });
     Cal.ns.site30('inline', { elementOrSelector: '#sq-cal', calLink: CAL_LINK, config: config });
     Cal.ns.site30('ui', { cssVarsPerTheme: { dark: { 'cal-brand': '#4a9eff' } }, hideEventTypeDetails: false, colorScheme: 'dark', layout: 'month_view' });
