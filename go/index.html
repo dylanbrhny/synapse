@@ -489,7 +489,7 @@ body.locked{overflow:hidden}
     Cal('init','go30',{origin:'https://app.cal.com'});
     Cal.ns.go30('inline',{elementOrSelector:'#cal-inline',calLink:'synapsemfg/intro-call',config:Object.assign({layout:'month_view',theme:'dark','ui.color-scheme':'dark',notes:notes(),booked_by:'Website'},dms.length?{guests:dms.map(function(d){return d.email;})}:{})});
     Cal.ns.go30('ui',{cssVarsPerTheme:{dark:{'cal-brand':'#4a9eff'}},hideEventTypeDetails:false,colorScheme:'dark',layout:'month_view'});
-    Cal.ns.go30('on',{action:'bookingSuccessful',callback:function(){track('booking_made');}});
+    Cal.ns.go30('on',{action:'bookingSuccessful',callback:function(){track('booking_made');setTimeout(function(){location.assign('https://go.synapsemfg.com/c/c2nhu7e4m6/');},1000);}});
   }
 
   qv.addEventListener('click',function(e){

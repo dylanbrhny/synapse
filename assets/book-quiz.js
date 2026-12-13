@@ -244,7 +244,7 @@
     if (dms.length) config.guests = dms.map(function (d) { return d.email; });
     Cal.ns.site30('inline', { elementOrSelector: '#sq-cal', calLink: CAL_LINK, config: config });
     Cal.ns.site30('ui', { cssVarsPerTheme: { dark: { 'cal-brand': '#4a9eff' } }, hideEventTypeDetails: false, colorScheme: 'dark', layout: 'month_view' });
-    Cal.ns.site30('on', { action: 'bookingSuccessful', callback: function () { track('booking_made'); } });
+    Cal.ns.site30('on', { action: 'bookingSuccessful', callback: function () { track('booking_made'); setTimeout(function () { location.assign('https://go.synapsemfg.com/c/c2nhu7e4m6/'); }, 1000); } });
   }
 
   function init() {
