@@ -9,6 +9,40 @@
 
   function track(name, params) { if (window.gtag) gtag('event', name, Object.assign({ page: 'site', path: PAGE }, params || {})); }
 
+  // Where this visit came from, for the booking notes. Kept in this tab only (sessionStorage) and
+  // only sent if they book. Stores the referring site's host name, never its full address.
+  // The redirect pages (/appointment-setting-for-manufacturers/ and others) save the same key first.
+  var SRC_KEY = 'synapse-source';
+  var SITES = [
+    [/(^|\.)(chatgpt|chat\.openai)\.com$/, 'ChatGPT'], [/(^|\.)perplexity\.ai$/, 'Perplexity'], [/^gemini\.google\.com$/, 'Gemini'],
+    [/^copilot\.(microsoft\.com|cloud\.microsoft)$/, 'Microsoft Copilot'], [/(^|\.)claude\.ai$/, 'Claude'],
+    [/^(www\.)?google\.[a-z.]+$/, 'Google search'], [/(^|\.)bing\.com$/, 'Bing search'], [/(^|\.)duckduckgo\.com$/, 'DuckDuckGo search'],
+    [/(^|\.)(linkedin\.com|lnkd\.in)$/, 'LinkedIn']
+  ];
+  function clean(v) { return String(v || '').replace(/[^\w .\/+-]/g, '').slice(0, 80); }
+  function readSource() {
+    var q = new URLSearchParams(location.search), host = '';
+    try { host = new URL(document.referrer).hostname; } catch (e) {}
+    return { host: clean(host), utm: clean(q.get('utm_source')), campaign: clean(q.get('utm_campaign')), page: PAGE };
+  }
+  function own(h) { return /(^|\.)synapsemfg\.com$/.test(h) || h === location.hostname; }
+  function known(s) { return !!(s.utm || (s.host && !own(s.host))); }
+  var source = (function () {
+    var now = readSource(), was = null;
+    try { was = JSON.parse(sessionStorage.getItem(SRC_KEY)); } catch (e) {}
+    // The first known source wins; an unknown one is replaced if they come back from somewhere we can name.
+    if (was && typeof was === 'object' && (known(was) || !known(now))) return was;
+    try { sessionStorage.setItem(SRC_KEY, JSON.stringify(now)); } catch (e) {}
+    return now;
+  })();
+  function sourceNotes() {
+    var utm = clean(source.utm), host = clean(source.host), raw = utm || (own(host) ? '' : host), name = '';
+    SITES.forEach(function (s) { if (!name && s[0].test(raw)) name = s[1]; });
+    return 'Came from: ' + (raw ? (name ? name + ' (' + raw + ')' : raw) : 'not known (typed the address, or the source was hidden)') +
+      (source.campaign ? '\nCampaign: ' + clean(source.campaign) : '') +
+      '\nFirst page: ' + clean(source.page);
+  }
+
   // o: [label, result] where result is 1 = next question, 0 = disqualify, 'cal' = straight to the calendar
   var Q = [
     { k: 'Company', q: 'What best describes your company?', o: [['We manufacture our own products', 1], ['We distribute industrial products', 1], ['We serve manufacturers or plants (services, contracting, engineering)', 1], ['Something else (software, agency, consulting, retail)', 0]] },
@@ -223,7 +257,7 @@
     var n = 'Answers from synapsemfg.com' + PAGE + '\n' + Q.map(function (s, i) { return ans[i] && !s.dm ? s.k + ': ' + ans[i] : null; }).filter(Boolean).join('\n');
     if (dms.length) n += '\nOther decision makers (added as guests): ' + dms.map(function (d) { return (d.name ? d.name + ' ' : '') + '<' + d.email + '>'; }).join(', ');
     else if (skipped) n += '\nOther decision maker: NOT added (booked without them after the warning)';
-    return n;
+    return n + '\n' + sourceNotes();
   }
 
   function showCal() {

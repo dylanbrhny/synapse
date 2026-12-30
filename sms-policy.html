@@ -478,6 +478,24 @@ u.q{text-decoration:underline;text-decoration-color:var(--accent);text-decoratio
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-421QZPKDMQ"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-421QZPKDMQ",{anonymize_ip:true});</script>
+<style id="footer-css">
+footer{display:block;max-width:1200px;margin:0 auto;padding:48px 0;border-top:1px solid var(--border-subtle);text-align:left;letter-spacing:normal;line-height:1.6}
+.footer-grid{display:grid;gap:32px;max-width:1100px;margin:0 auto;padding:0 24px}
+.footer-brand{font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--text-muted)}
+footer .footer-tag{font-size:13px;color:var(--text-muted);margin:8px 0 0;max-width:260px}
+footer .footer-heading{font-size:12px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin:0;font-size:16px}
+footer li a{display:inline-block;padding:3px 0;color:var(--text-muted);text-decoration:none;font-size:13px;transition:color .2s}
+footer li a:hover{color:var(--text-primary);text-decoration:none}
+.footer-logins{display:grid;gap:10px;margin-top:16px;max-width:280px}
+.footer-login{display:flex;flex-direction:column;gap:2px;padding:10px 14px;border:1px solid var(--border);border-radius:8px;background:var(--bg-card);color:var(--text-primary);text-decoration:none;font-size:13px;font-weight:600;line-height:1.3}
+.footer-login:hover,.footer-login:focus-visible{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.footer-login span{font-size:11px;font-weight:400;color:var(--text-muted)}
+.footer-social{display:flex;gap:12px;margin-top:14px}
+.footer-social a{color:var(--text-muted);padding:10px 6px;display:inline-flex}
+.footer-social a:hover{color:var(--text-primary)}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
@@ -490,13 +508,23 @@ u.q{text-decoration:underline;text-decoration-color:var(--accent);text-decoratio
   <span class="doc-tag">Legal</span>
   <nav aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">SMS Policy</li></ol></nav>
   <h1>SMS Messaging Policy</h1>
-  <div class="updated">Last updated: November 29, 2026</div>
+  <div class="updated">Last updated: December 29, 2026</div>
 
   <h2>Overview</h2>
-  <p>Synapse Mfg operates outbound sales programs on behalf of industrial manufacturing clients. Our sales representatives contact prospects via phone, email, and LinkedIn. SMS is used only with express consent, obtained in one of two ways: through the consent checkboxes on the <a href="#opt-in">SMS opt-in form</a> on this page or our request information form, or when a prospect explicitly asks for materials by text during an active sales conversation and confirms by reply. Messages are limited to what was requested, such as capabilities overviews, case studies, and appointment confirmations. Current clients receive separate account messages under the <a href="#client-account-messages">Client Account Messages</a> section below.</p>
+  <p>Synapse Mfg operates outbound sales programs on behalf of industrial manufacturing clients. Our sales representatives contact prospects via phone, email, and LinkedIn. Radiant Digital, LLC, doing business as Synapse Mfg, sends every text described here on its own behalf, and only to people who have agreed to receive it. We do not text purchased lists.</p>
+  <p>The types of texts we send:</p>
+  <ul>
+    <li><strong>Requested materials and follow-ups</strong> to prospects who asked for them, up to 4 messages per month</li>
+    <li><a href="#meeting-texts">Meeting confirmations and reminders</a>, up to 4 messages per meeting</li>
+    <li><a href="#missed-call-texts">Follow-ups after a voicemail or missed call</a>, only to people who have already opted in</li>
+    <li><a href="#client-account-messages">Client account messages</a> to the owners and staff of our current clients, typically daily on business days</li>
+    <li><strong>Promotional messages</strong>, only with the separate promotional consent on our website form, up to 4 messages per month</li>
+  </ul>
 
-  <h2>How Prospects Opt In</h2>
-  <p><strong>Method 1: website form.</strong> On the <a href="#opt-in">SMS opt-in form at the bottom of this page</a> or on our request information page, a visitor enters a mobile number and ticks a clearly labeled, unchecked consent box that states the message types, that frequency varies up to 4 messages per month, that message and data rates may apply, the STOP and HELP keywords, and that consent is not a condition of purchase. The submission, including the consent selections and timestamp, is recorded.</p><p><strong>Method 2: verbal request with text confirmation.</strong> Consent is obtained through a clear, two-step verbal-plus-text confirmation process during an active sales conversation:</p>
+  <h2 id="how-to-opt-in">How People Opt In</h2>
+  <p>There are five ways to opt in. Consent is never a condition of purchase.</p>
+  <p><strong>Method 1: website form.</strong> On the <a href="#opt-in">SMS opt-in form at the bottom of this page</a> or on our <a href="/request-information/">request information page</a>, a visitor enters a mobile number and ticks a clearly labeled consent box. The boxes start unticked, and the form can be sent without ticking them. Each box states our business name, the message types, how often we text, that message and data rates may apply, the STOP and HELP keywords, and that consent is not a condition of purchase, with links to our Privacy Policy and Terms. The submission, including the consent selections and timestamp, is recorded.</p>
+  <p><strong>Method 2: verbal request with text confirmation.</strong> A prospect asks for materials by text during a sales conversation, then confirms by reply:</p>
 
   <div class="opt-in-box">
     <h3>Opt-In Process</h3>
@@ -522,7 +550,7 @@ u.q{text-decoration:underline;text-decoration-color:var(--accent);text-decoratio
       <div class="step-content">
         <p><strong>Confirmation Text</strong></p>
         <p>The prospect receives a one-time confirmation text:</p>
-        <div class="sample-msg">Reply YES to confirm you'd like to receive the materials you requested via text from Synapse Mfg. Msg &amp; data rates may apply. Reply STOP to opt-out.</div>
+        <div class="sample-msg">Reply YES to confirm you'd like to receive the materials you requested via text from Synapse Mfg (Radiant Digital, LLC). Msg &amp; data rates may apply. Reply STOP to opt-out.</div>
       </div>
     </div>
 
@@ -535,22 +563,53 @@ u.q{text-decoration:underline;text-decoration-color:var(--accent);text-decoratio
     </div>
   </div>
 
+  <p><strong>Method 3: verbal agreement on a call or in person.</strong> A prospect who books a meeting, or a client on their onboarding call, is read a consent script and says yes. The scripts are under <a href="#meeting-texts">Meeting Confirmations and Reminders</a> and <a href="#client-account-messages">Client Account Messages</a> below. Our representative records the name, mobile number, date, and method of consent before any text is sent.</p>
+  <p>For follow-ups about a request, including after a voicemail or missed call, our representative asks:</p>
+  <div class="sample-msg">"Can Radiant Digital, LLC, doing business as Synapse Mfg, text you follow-ups about your request, including if we miss each other by phone? Msg frequency varies, up to 4 a month. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Is that OK?"</div>
+
+  <p id="keyword-opt-in"><strong>Method 4: texting a keyword.</strong> A person texts START to the Synapse Mfg number our representative gave them. This wording is given with the number:</p>
+  <div class="sample-msg">Text START to get texts from Radiant Digital, LLC, doing business as Synapse Mfg, about your request, missed calls, meetings and account. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. Consent is not a condition of purchase. Terms: synapsemfg.com/terms.html. Privacy: synapsemfg.com/privacy.html.</div>
+  <p>We reply with a confirmation text:</p>
+  <div class="sample-msg">Synapse Mfg (Radiant Digital, LLC): You're opted in to texts about your request, missed calls, meetings and account. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.</div>
+
+  <p id="signed-form"><strong>Method 5: signed form.</strong> A client or prospect signs a paper or digital form with a separate consent box. The box starts unticked, and the form can be signed without ticking it. It reads:</p>
+  <div class="sample-msg">&#9744; I agree to receive text messages from Radiant Digital, LLC, doing business as Synapse Mfg, about my request, missed calls, meetings and account at the mobile number I have given. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. Consent is not a condition of purchase. Terms: synapsemfg.com/terms.html. Privacy: synapsemfg.com/privacy.html.</div>
+  <p>We keep the signed form as the record of consent.</p>
+
   <h2>What Prospects Receive</h2>
-  <p>SMS messages from Synapse Mfg are limited to materials a prospect has specifically requested. Examples include:</p>
+  <p>SMS messages from Synapse Mfg to prospects are limited to what they agreed to receive. Examples include:</p>
   <ul>
     <li>Capabilities brochures and company overviews</li>
     <li>Product or equipment spec sheets</li>
     <li>Case studies and reference documents</li>
     <li>Brief follow-up notes related to materials previously sent</li>
+    <li>Confirmations and reminders for meetings they booked</li>
   </ul>
-  <p>Message frequency varies, up to 4 messages per month. Promotional messages are sent only to people who ticked the separate promotional consent box on a website form; Synapse Mfg does not send bulk SMS campaigns to anyone who has not opted in.</p>
+  <p>Message frequency varies, up to 4 messages per month, plus up to 4 per meeting booked. Promotional messages are sent only to people who ticked the separate promotional consent box on a website form; Synapse Mfg does not send bulk SMS campaigns to anyone who has not opted in.</p>
+
+  <h2 id="meeting-texts">Meeting Confirmations and Reminders</h2>
+  <p>A prospect who books a meeting with one of our clients can choose to get a confirmation and reminders for it by text.</p>
+  <p><strong>How prospects opt in.</strong> When a prospect agrees to a meeting on a call, our representative asks:</p>
+  <div class="sample-msg">"Can Radiant Digital, LLC, doing business as Synapse Mfg, text you a confirmation and a reminder for this meeting? Up to 4 msgs per meeting. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Is that OK?"</div>
+  <p>If the prospect says yes, we record it and send one text:</p>
+  <div class="sample-msg">Synapse Mfg (Radiant Digital, LLC): Reply YES to get your meeting confirmation and reminder by text. Msg &amp; data rates may apply. Reply STOP to opt out.</div>
+  <p>Nothing more is sent until the prospect replies YES. If the prospect says no or gives no answer, we send no texts. A prospect can also opt in with the website form.</p>
+  <p><strong>What prospects receive.</strong> A confirmation, reminders, and replies about changing the time. These contain no marketing or promotional content. Examples:</p>
+  <div class="sample-msg">Synapse Mfg: Your meeting with [Client Company] is confirmed for [MM/DD] at [Time] ET. A calendar invite was sent to [Email]. Questions? Reply here. Reply STOP to opt out.</div>
+  <div class="sample-msg">Synapse Mfg: Reminder, your call with [Rep Name] from [Client Company] is tomorrow at [Time] ET. Need a new time? Reply here. Reply HELP for help, STOP to opt out.</div>
+  <p><strong>Frequency.</strong> Up to 4 messages per meeting. Message and data rates may apply. Reply STOP at any time to opt out, or HELP for help.</p>
+
+  <h2 id="missed-call-texts">Voicemail and Missed Call Follow-Ups</h2>
+  <p>When we leave a voicemail for someone, or miss a call from them, we may send one short follow-up text. We send it only if that person has already opted in by one of the methods above. Leaving a voicemail, or calling us, is not treated as consent to receive texts. Example:</p>
+  <div class="sample-msg">Synapse Mfg (Radiant Digital, LLC): Hi [First Name], sorry we missed each other. Reply here with a good time to talk. Reply STOP to opt out.</div>
+  <p><strong>Frequency.</strong> One text per voicemail or missed call, counted toward the limit of 4 messages per month. Message and data rates may apply. Reply STOP at any time to opt out, or HELP for help.</p>
 
   <h2 id="client-account-messages">Client Account Messages</h2>
-  <p>Synapse Mfg sends text messages to the owners and staff of our current clients about the sales program we run for them. We do not send these messages to prospects, purchased lists, or anyone who is not a current client.</p>
-  <p><strong>What clients receive.</strong> Details of new leads and quote requests, booked meetings, campaign progress updates, call scheduling, and replies to questions about their account. Messages may be sent in a group text with the client's team or one-to-one, and may include prospect contact details and links to call notes or recordings. They contain no marketing or promotional content.</p>
+  <p>Radiant Digital, LLC, doing business as Synapse Mfg, sends text messages to the owners and staff of our current clients about the sales program we run for them. We do not send these messages to prospects, purchased lists, or anyone who is not a current client.</p>
+  <p><strong>What clients receive.</strong> Details of new leads and quote requests, booked meetings and changes to them, campaign progress updates, call scheduling, and replies to questions about their account. Messages may be sent in a group text with the client's team or one-to-one, and may include prospect contact details and links to call notes or recordings. They contain no marketing or promotional content.</p>
   <p><strong>How clients opt in.</strong> During the client onboarding call, we ask for the mobile number of each team member to be added and read this script:</p>
-  <div class="sample-msg">"Synapse Mfg will text your team about your leads, meetings, updates and scheduling. Frequency varies, typically daily on business days. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. Terms: synapsemfg.com/terms.html. Privacy: synapsemfg.com/privacy.html. Do you agree to receive these texts?"</div>
-  <p>A number is added only after the client says yes. Clients may also opt in by texting our business number first.</p>
+  <div class="sample-msg">"Radiant Digital, LLC dba Synapse Mfg will text your team about your leads, meetings, updates and scheduling. Frequency varies, typically daily on business days. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. Terms: synapsemfg.com/terms.html. Privacy: synapsemfg.com/privacy.html. Do you agree to receive these texts?"</div>
+  <p>A number is added only after the client says yes. Clients may also opt in by texting our business number first, by <a href="#keyword-opt-in">keyword</a>, or on a <a href="#signed-form">signed form</a>.</p>
   <p><strong>Confirmation message.</strong> After opting in, each client receives:</p>
   <div class="sample-msg">Synapse Mfg: You're opted in to texts about your account, leads, meetings and updates. Msg frequency varies, typically daily on business days. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.</div>
   <p><strong>Frequency.</strong> Varies, typically daily on business days. Message and data rates may apply. Reply STOP at any time to opt out, or HELP for help.</p>
@@ -560,22 +619,22 @@ u.q{text-decoration:underline;text-decoration-color:var(--accent);text-decoratio
   <div class="keyword-grid">
     <div class="keyword-card">
       <div class="keyword-label">REPLY: HELP</div>
-      <p>Thank you for contacting Synapse Mfg. For support, email sales@synapsemfg.com or visit synapsemfg.com. Reply STOP to opt-out.</p>
+      <p>You get a reply with how to opt out. For support from a person, email sales@synapsemfg.com. INFO works too.</p>
     </div>
     <div class="keyword-card">
       <div class="keyword-label">REPLY: STOP</div>
-      <p>You have successfully opted out of messages from Synapse Mfg. You will receive no further messages. Reply START to resubscribe.</p>
+      <p>You are unsubscribed and get one text confirming it, then no further messages from that number. CANCEL, END, QUIT and UNSUBSCRIBE work too. Reply START to resubscribe.</p>
     </div>
   </div>
 
   <h2>Data Privacy</h2>
-  <p>Phone numbers and SMS opt-in consent collected by Synapse Mfg are not shared with third parties or affiliates for marketing or promotional purposes. SMS opt-in is obtained separately from any other communication channel and is treated as a distinct consent under our <a href="privacy.html">Privacy Policy</a>.</p>
+  <p>Phone numbers and SMS opt-in consent collected by Radiant Digital, LLC, doing business as Synapse Mfg, are never shared, sold or rented to anyone, including third parties and affiliates, for marketing or promotional purposes. SMS opt-in is obtained separately from any other communication channel and is treated as a distinct consent under our <a href="privacy.html">Privacy Policy</a>.</p>
 
   <h2>Message and Data Rates</h2>
   <p>Standard message and data rates may apply based on your mobile carrier and service plan. Synapse Mfg does not charge recipients to receive SMS messages.</p>
 
   <h2>Age Requirement</h2>
-  <p>The Synapse Mfg SMS program is intended for business contacts who are 18 years of age or older. By opting in, you confirm that you are at least 18.</p>
+  <p>The Synapse Mfg (Radiant Digital, LLC) SMS program is intended for business contacts who are 18 years of age or older. By opting in, you confirm that you are at least 18.</p>
 
   <h2>Carrier Disclaimer</h2>
   <p>Wireless carriers are not liable for delayed or undelivered messages.</p>
@@ -586,9 +645,8 @@ u.q{text-decoration:underline;text-decoration-color:var(--accent);text-decoratio
   <h2>Contact</h2>
   <p>For questions about our SMS practices, opt-in process, or to request manual opt-out, contact us at:</p>
   <p>
-    Synapse Mfg<br>
+    Synapse Mfg (Radiant Digital, LLC)<br>
     Email: <a href="mailto:sales@synapsemfg.com">sales@synapsemfg.com</a><br>
-    Phone: <a href="tel:+15615069230">(561) 506-9230</a><br>
     Website: <a href="https://www.synapsemfg.com/">synapsemfg.com</a>
   </p>
 
@@ -606,9 +664,9 @@ u.q{text-decoration:underline;text-decoration-color:var(--accent);text-decoratio
         <label class="field" for="oi-email">Email<input id="oi-email" name="Email" type="email" required autocomplete="email"></label>
         <label class="field" for="oi-phone">Mobile phone number<input id="oi-phone" name="Mobile phone" type="tel" required autocomplete="tel" placeholder="(555) 555-5555"></label>
       </div>
-      <label class="optin-consent"><input type="checkbox" name="SMS consent (informational)" value="Yes"> <span>I agree to receive informational text messages from Radiant Digital, LLC, doing business as Synapse Mfg, about my request, including follow-ups and appointment confirmations, at the mobile number provided. Message frequency varies, up to 4 messages per month. Message and data rates may apply. Reply STOP to opt out at any time. Reply HELP for help. Consent is not a condition of purchase.</span></label>
-      <label class="optin-consent"><input type="checkbox" name="SMS consent (promotional)" value="Yes"> <span>I agree to receive promotional and marketing text messages from Radiant Digital, LLC, doing business as Synapse Mfg, about cold calling and appointment setting for manufacturers at the mobile number provided. Message frequency varies, up to 4 messages per month. Message and data rates may apply. Reply STOP to opt out at any time. Reply HELP for help. Consent is not a condition of purchase.</span></label>
-      <p class="optin-disclosure">Message types: informational messages about your request and appointment confirmations, and, with the separate promotional consent above, marketing messages about Synapse Mfg services. Message frequency: varies, up to 4 messages per month. Message and data rates may apply. Opt out: reply STOP to any message to stop receiving texts from Radiant Digital, LLC (Synapse Mfg). Help: reply HELP or call <a href="tel:+15615069230">(561) 506-9230</a>. Both checkboxes are optional. Mobile information is not shared with third parties or affiliates for marketing or promotional purposes. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</p>
+      <label class="optin-consent"><input type="checkbox" name="SMS consent (informational)" value="Yes"> <span>I agree to receive informational text messages from Radiant Digital, LLC, doing business as Synapse Mfg, about my request, including follow-ups after a voicemail or missed call, and confirmations and reminders for meetings I book, at the mobile number provided. Message frequency varies, up to 4 messages per month, plus up to 4 per meeting I book. Message and data rates may apply. Reply STOP to opt out at any time. Reply HELP for help. Consent is not a condition of purchase. See our <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms &amp; Conditions</a>.</span></label>
+      <label class="optin-consent"><input type="checkbox" name="SMS consent (promotional)" value="Yes"> <span>I agree to receive promotional and marketing text messages from Radiant Digital, LLC, doing business as Synapse Mfg, about cold calling and appointment setting for manufacturers at the mobile number provided. Message frequency varies, up to 4 messages per month. Message and data rates may apply. Reply STOP to opt out at any time. Reply HELP for help. Consent is not a condition of purchase. See our <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms &amp; Conditions</a>.</span></label>
+      <p class="optin-disclosure">Message types: informational messages about your request, follow-ups after a voicemail or missed call, and meeting confirmations and reminders, and, with the separate promotional consent above, marketing messages about Synapse Mfg services. Message frequency: varies, up to 4 messages per month, plus up to 4 per meeting you book. Message and data rates may apply. Opt out: reply STOP to any message to stop receiving texts from Radiant Digital, LLC (Synapse Mfg). Help: reply HELP or email <a href="mailto:sales@synapsemfg.com">sales@synapsemfg.com</a>. Both checkboxes are optional. Mobile information is not shared with third parties or affiliates for marketing or promotional purposes. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</p>
       <button type="submit">Submit opt-in</button>
     </form>
   </section>
@@ -616,7 +674,7 @@ u.q{text-decoration:underline;text-decoration-color:var(--accent);text-decoratio
 
 <footer>
   <div class="footer-grid three">
-    <div class="footer-col"><div class="footer-brand">Synapse Mfg</div><p class="footer-tag">Pay-per-appointment cold calling, exclusively for manufacturers. 100% done for you; you just take the meetings.</p><p class="footer-tag footer-phone"><a href="tel:+15615069230">(561) 506-9230</a></p><p class="footer-tag">Site last reviewed October 28, 2026.</p><div class="footer-logins"><a class="footer-login" href="https://ops.synapsemfg.com/rep/login" rel="nofollow noopener">Employee login</a><a class="footer-login" href="https://ops.synapsemfg.com/client/login" rel="nofollow noopener">Client login<span>See your campaign, call activity and appointments set</span></a></div></div>
+    <div class="footer-col"><div class="footer-brand">Synapse Mfg</div><p class="footer-tag">Synapse Mfg is a trade name of Radiant Digital, LLC.</p><p class="footer-tag">Pay-per-appointment cold calling, exclusively for manufacturers. 100% done for you; you just take the meetings.</p><p class="footer-tag">Site last reviewed October 28, 2026.</p><div class="footer-logins"><a class="footer-login" href="https://ops.synapsemfg.com/rep/login" rel="nofollow noopener">Employee login</a><a class="footer-login" href="https://ops.synapsemfg.com/client/login" rel="nofollow noopener">Client login<span>See your campaign, call activity and appointments set</span></a></div></div>
     <div class="footer-col"><p class="footer-heading">Company</p><ul><li><a href="/how-it-works/">How it works</a></li><li><a href="/#pricing">How pricing is set</a></li><li><a href="/#faq">Questions manufacturers ask</a></li><li><a href="/blog/">Blog</a></li><li><a href="/about/">About Synapse Mfg</a></li><li><a href="https://cal.com/synapsemfg/intro-call?booked_by=Website" target="_blank" rel="noopener">Book a call<span class="sr-only"> (opens in a new tab)</span></a></li></ul></div>
     <div class="footer-col"><p class="footer-heading">Legal</p><ul><li><a href="/privacy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms &amp; Conditions</a></li><li><a href="/sms-policy.html">SMS Policy</a></li><li><a href="/accessibility/">Accessibility</a></li></ul>
       <div class="footer-social"><a href="https://www.linkedin.com/company/synapsemfg/" rel="noopener noreferrer" target="_blank" aria-label="Synapse Mfg on LinkedIn (opens in a new tab)"><svg width="20" height="20" viewBox="0 0 18 19" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_li)"><path d="M16.6676 0.666992H1.32891C0.594141 0.666992 0 1.24707 0 1.96426V17.3662C0 18.0834 0.594141 18.667 1.32891 18.667H16.6676C17.4023 18.667 18 18.0834 18 17.3697V1.96426C18 1.24707 17.4023 0.666992 16.6676 0.666992ZM5.34023 16.0057H2.66836V7.41348H5.34023V16.0057ZM4.0043 6.24277C3.14648 6.24277 2.45391 5.5502 2.45391 4.6959C2.45391 3.8416 3.14648 3.14902 4.0043 3.14902C4.85859 3.14902 5.55117 3.8416 5.55117 4.6959C5.55117 5.54668 4.85859 6.24277 4.0043 6.24277ZM15.3387 16.0057H12.6703V11.8291C12.6703 10.8342 12.6527 9.55098 11.2816 9.55098C9.89297 9.55098 9.68203 10.6373 9.68203 11.7588V16.0057H7.01719V7.41348H9.57656V8.5877H9.61172C9.9668 7.9127 10.8387 7.19902 12.1359 7.19902C14.8395 7.19902 15.3387 8.97793 15.3387 11.2912V16.0057Z" fill="currentColor"/></g><defs><clipPath id="clip0_li"><rect width="18" height="18" fill="white" transform="translate(0 0.666992)"/></clipPath></defs></svg></a><a href="https://www.youtube.com/@synapsemfg" rel="noopener noreferrer" target="_blank" aria-label="Synapse Mfg on YouTube (opens in a new tab)"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg></a><a href="https://www.facebook.com/profile.php?id=61582276070226" rel="noopener noreferrer" target="_blank" aria-label="Synapse Mfg on Facebook (opens in a new tab)"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.3H7.4V14h2.8v8h3.3z"/></svg></a><a href="https://www.instagram.com/synapsemfg/" rel="noopener noreferrer" target="_blank" aria-label="Synapse Mfg on Instagram (opens in a new tab)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></div>
