@@ -1,10 +1,12 @@
-// Qualifying quiz for synapsemfg.com. Every link to the 30-minute Cal.com event opens it;
+// Qualifying quiz for synapsemfg.com. Every link to /#book opens it;
 // the calendar only shows once they qualify. Someone who is not the sole decision maker must
 // add the other decision maker's email, and that person is added to the invite as a guest.
-// The links keep their cal.com href, so the calendar still works without JavaScript.
+// Never link a page straight to cal.com: opening such a link in a new tab, or copying it, skips the quiz.
+// /#book opens the quiz in a new tab too. The website has its own Cal.com event; reps book on intro-call.
 (function () {
-  var CAL_LINK = 'synapsemfg/intro-call';
-  var LINK_SEL = 'a[href*="cal.com/' + CAL_LINK + '"]';
+  var CAL_LINK = 'synapsemfg/website-intro-call';
+  // The cal.com half catches pages a browser cached before the links changed.
+  var LINK_SEL = 'a[href$="/#book"],a[href*="cal.com/synapsemfg/intro-call"]';
   var PAGE = location.pathname;
 
   function track(name, params) { if (window.gtag) gtag('event', name, Object.assign({ page: 'site', path: PAGE }, params || {})); }
@@ -295,7 +297,9 @@
       open(a.getAttribute('data-cta') || 'link');
     }, true);
     // /book/ redirects to /#book, which opens the quiz on arrival.
-    if (location.hash === '#book') open('book-link');
+    function fromHash() { if (location.hash === '#book') open('book-link'); }
+    fromHash();
+    window.addEventListener('hashchange', fromHash);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
